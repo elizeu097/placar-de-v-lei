@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placar de Vôlei</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Placar de Vôlei</h1>
+            <p>Acompanhe a pontuação do seu jogo em tempo real</p>
+        </div>
+        
+        <div class="match-info">
+            <div class="team-info">
+                <div class="team-name" id="teamAName">Time A</div>
+                <div class="team-location">Casa</div>
+            </div>
+            <div class="match-details">
+                <div class="set-info">Set <span id="currentSet">1</span> de 3</div>
+                <div class="points-info" id="pointsInfo">Pontuação: 25 pontos</div>
+            </div>
+            <div class="team-info">
+                <div class="team-name" id="teamBName">Time B</div>
+                <div class="team-location">Visitante</div>
+            </div>
+        </div>
+        
+        <div class="score-container">
+            <div class="team-score">
+                <div class="score" id="teamAScore">0</div>
+                <div class="sets-container">
+                    <div class="sets-title">Sets Ganhos</div>
+                    <div class="sets" id="teamASets">
+                        <div class="set">0</div>
+                        <div class="set">0</div>
+                        <div class="set">0</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="center-info">
+                <div class="vs">VS</div>
+                <div class="set-score" id="setScore">0 - 0</div>
+            </div>
+            
+            <div class="team-score">
+                <div class="score" id="teamBScore">0</div>
+                <div class="sets-container">
+                    <div class="sets-title">Sets Ganhos</div>
+                    <div class="sets" id="teamBSets">
+                        <div class="set">0</div>
+                        <div class="set">0</div>
+                        <div class="set">0</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <div class="team-controls">
+                <button class="control-btn point-btn" id="teamAPoint">Ponto Time A</button>
+                <button class="control-btn undo-btn" id="teamAUndo">Desfazer Time A</button>
+            </div>
+            
+            <div class="center-controls">
+                <button class="control-btn nextset-btn" id="nextSet" disabled>Próximo Set</button>
+                <button class="control-btn reset-btn" id="resetMatch">Reiniciar</button>
+            </div>
+            
+            <div class="team-controls">
+                <button class="control-btn point-btn" id="teamBPoint">Ponto Time B</button>
+                <button class="control-btn undo-btn" id="teamBUndo">Desfazer Time B</button>
+            </div>
+        </div>
+        
+        <div class="history">
+            <h3>Histórico de Pontuação</h3>
+            <div class="history-log" id="historyLog">
+                <div class="log-entry">Jogo iniciado. Boa sorte aos times!</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
